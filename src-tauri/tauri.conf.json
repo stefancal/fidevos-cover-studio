@@ -1,0 +1,63 @@
+{
+  "productName": "Fidevos Cover Studio",
+  "version": "1.0.0",
+  "identifier": "it.fidevos.coverstudio",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://127.0.0.1:5173",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Fidevos Cover Studio",
+        "width": 1200,
+        "maximized": true,
+        "height": 720,
+        "minWidth": 840,
+        "minHeight": 620,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'",
+      "capabilities": [
+        {
+          "identifier": "editor",
+          "windows": [
+            "main"
+          ],
+          "permissions": [
+            "core:default",
+            "dialog:allow-message",
+            "core:window:allow-destroy"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "app",
+      "dmg"
+    ],
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.icns",
+      "icons/icon.png"
+    ],
+    "windows": {
+      "nsis": {
+        "languages": [
+          "Italian"
+        ]
+      },
+      "webviewInstallMode": {
+        "type": "skip"
+      }
+    }
+  }
+}

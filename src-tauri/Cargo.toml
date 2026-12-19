@@ -1,0 +1,15 @@
+[package]
+name = "fidevos-cover-studio"
+version = "1.0.0"
+edition = "2021"
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+base64 = "0.22"
+tempfile = "3"
+[profile.release]
+opt-level = 1
+strip = true
+
