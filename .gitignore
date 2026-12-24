@@ -8,7 +8,6 @@ src-tauri/icons/ios
 test-results
 playwright-report
 .DS_Store
-/release/
 
 # Generated cover exports and visual review output
 /BIRRERIA.png
